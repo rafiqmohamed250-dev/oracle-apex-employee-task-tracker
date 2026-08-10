@@ -1,54 +1,60 @@
-# Employee Task Tracker
+# Inventory & Supply Chain Management
 
-A small task-management application built with Oracle APEX and Oracle Database.
+A web-based Inventory & Supply Chain Management system built using Oracle APEX and Oracle SQL.
+
+## Project Overview
+
+This application provides a simple solution for managing products, inventory, suppliers, purchase orders, orders, and employee tasks in one system.
 
 ## Features
 
-- Create and edit tasks
-- Assign tasks to employees
-- Set task priority
-- Track task status
-- Manage due dates
-- Interactive reports
-- Dashboard cards
-- Status chart
+- Product Management
+- Inventory Tracking
+- Supplier Management
+- Purchase Orders Management
+- Order Management
+- Order Details
+- Employee Task Management
+- Dashboard with real-time summary
+- Interactive Reports
+- Oracle SQL Database Integration
+
+## Dashboard
+
+The Home Dashboard provides an overview of:
+
+- Total Products: 4
+- Total Items in Stock: 61
+- Total Orders: 3
+- Total Purchase Orders: 3
+- Total Tasks: 4
 
 ## Technologies
 
 - Oracle APEX
 - Oracle SQL
-- PL/SQL
+- Oracle Database
+- HTML / CSS
+- SQL Queries
 
-## Database
+## Application Pages
 
-The application uses the `APEX_TASKS` table with the following fields:
+- Home
+- Products
+- Inventory
+- Orders
+- Order Details
+- Suppliers
+- Purchase Orders
+- Tasks
+- Login
 
-| Field | Description |
-|---|---|
-| TASK_ID | Unique task identifier |
-| TASK_TITLE | Task name |
-| ASSIGNED_TO | Employee responsible for the task |
-| PRIORITY | Low, Medium, or High |
-| STATUS | Pending, In Progress, or Completed |
-| DUE_DATE | Task due date |
-| CREATED_AT | Creation date |
+## Project Structure
 
-## APEX Pages
+The repository includes the Oracle APEX application export and database setup files required for the project.
 
-1. Dashboard
-2. Tasks - Interactive Report
-3. Task Form
+## Author
 
-## Setup
+Mohamed Rafiq
 
-1. Open an Oracle APEX workspace.
-2. Go to **SQL Workshop → SQL Commands**.
-3. Run `database/setup.sql`.
-4. Create an APEX application.
-5. Add an Interactive Report using `APEX_TASKS`.
-6. Add a Form for inserting and editing tasks.
-7. Add Dashboard cards and a chart using the queries in `setup.sql`.
-
-## Project
-
-Employee Task Tracker is a compact example of a database-driven business application using Oracle APEX.
+Management Information Systems (MIS)
